@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* ألوان الهوية البصرية */
+  --color-primary: #6d28d9;         /* البنفسجي الأساسي للأزرار والعناصر الفعالة */
+  --color-primary-hover: #5b21b6;   /* درجة أغمق عند التمرير أو الضغط */
+  --color-primary-soft: #ede9fe;    /* خلفية بنفسجية خفيفة جدًا للشارات والتنبيهات */
+
+  --color-canvas: #eeeeee;          /* خلفية المتجر الهادئة */
+  --color-surface: #ffffff;         /* سطح البطاقات والقوائم */
+  --color-surface-muted: #f5f4f8;   /* خلفية ثانوية للأقسام الفرعية والحقول */
+
+  --color-ink: #14111f;             /* لون النص الرئيسي (داكن مريح وقوي التباين) */
+  --color-ink-muted: #5c5670;       /* لون النصوص الثانوية والوصف */
+  --color-border-subtle: #e2dfec;   /* حدود ناعمة ومرتبة */
+
+  /* الخطوط */
+  --font-sans: "Cairo", system-ui, -apple-system, sans-serif;
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ظلال احترافية ناعمة */
+  --shadow-card: 0 8px 24px -6px rgba(20, 17, 31, 0.06), 0 2px 6px -1px rgba(109, 40, 217, 0.04);
+  --shadow-primary: 0 10px 20px -6px rgba(109, 40, 217, 0.35);
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+}
