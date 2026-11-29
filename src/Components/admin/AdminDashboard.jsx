@@ -77,18 +77,21 @@ export default function AdminDashboard({ session, onBackToStore }) {
         >
           <ClipboardList className="h-4 w-4" />
           {/* <span>إدارة الطلبات</span> */}
-          <AdminOrders />
         </button>
       </div>
 
       {/* محتوى التبويب المختار */}
       {activeTab === 'products' ? (
         <div className="rounded-2xl border border-border-subtle bg-surface p-6 shadow-card text-sm text-ink-muted">
-          قسم إدارة المنتجات جاهز للربط (الخطوة القادمة).
+          {/* قسم إدارة المنتجات جاهز للربط (الخطوة القادمة). */}
+
+          <AdminOrders />
+
         </div>
       ) : (
         <div className="rounded-2xl border border-border-subtle bg-surface p-6 shadow-card text-sm text-ink-muted">
-          قسم إدارة الطلبات جاهز للربط (بعد إدارة المنتجات).
+          {/* قسم إدارة الطلبات جاهز للربط (بعد إدارة المنتجات). */}
+
         </div>
       )}
     </div>
