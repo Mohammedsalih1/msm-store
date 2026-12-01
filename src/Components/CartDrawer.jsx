@@ -142,7 +142,7 @@ export default function CartDrawer({ isOpen, onClose, onProceedToCheckout }) {
                         <button
                           type="button"
                           onClick={() => removeFromCart(item.productId, item.size)}
-                          className="rounded p-1 text-ink-muted transition hover:text-red-600"
+                          className="rounded cursor-pointer p-1 text-ink-muted transition hover:text-red-600"
                           aria-label="حذف"
                         >
                           <Trash2 className="h-3.5 w-3.5" />
@@ -156,7 +156,7 @@ export default function CartDrawer({ isOpen, onClose, onProceedToCheckout }) {
                             onClick={() =>
                               updateQuantity(item.productId, item.size, item.quantity - 1)
                             }
-                            className="flex h-5 w-5 items-center justify-center rounded text-ink hover:bg-surface-muted"
+                            className="flex cursor-pointer h-5 w-5 items-center justify-center rounded text-ink hover:bg-surface-muted"
                             aria-label="تقليل الكمية"
                           >
                             <Minus className="h-3 w-3" />
@@ -169,7 +169,7 @@ export default function CartDrawer({ isOpen, onClose, onProceedToCheckout }) {
                             onClick={() =>
                               updateQuantity(item.productId, item.size, item.quantity + 1)
                             }
-                            className="flex h-5 w-5 items-center justify-center rounded text-ink hover:bg-surface-muted"
+                            className="flex h-5 cursor-pointer w-5 items-center justify-center rounded text-ink hover:bg-surface-muted"
                             aria-label="زيادة الكمية"
                           >
                             <Plus className="h-3 w-3" />
@@ -201,7 +201,7 @@ export default function CartDrawer({ isOpen, onClose, onProceedToCheckout }) {
                 <button
                   type="button"
                   onClick={clearCart}
-                  className="rounded-xl border border-border-subtle px-3 py-2 text-xs font-bold text-ink-muted transition hover:text-red-600"
+                  className="rounded-xl cursor-pointer border border-border-subtle px-3 py-2 text-xs font-bold text-ink-muted transition hover:text-red-600"
                 >
                   تفريغ
                 </button>
@@ -209,7 +209,7 @@ export default function CartDrawer({ isOpen, onClose, onProceedToCheckout }) {
                 <button
                   type="button"
                   onClick={onProceedToCheckout}
-                  className="flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-primary py-2 text-xs font-bold text-white shadow-primary transition hover:bg-primary-hover"
+                  className="flex cursor-pointer flex-1 items-center justify-center gap-1.5 rounded-xl bg-primary py-2 text-xs font-bold text-white shadow-primary transition hover:bg-primary-hover"
                 >
                   <span>إتمام الطلب</span>
                   <ArrowLeft className="h-3.5 w-3.5" />

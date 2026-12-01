@@ -81,7 +81,7 @@ export default function ProductCard({ product }) {
                     key={size}
                     type="button"
                     onClick={() => setSelectedSize(size)}
-                    className={`h-8 min-w-10 rounded-lg border text-xs font-bold transition ${
+                    className={`h-8 cursor-pointer min-w-10 rounded-lg border text-xs font-bold transition ${
                       isSelected
                         ? 'border-primary bg-primary text-white shadow-sm'
                         : 'border-border-subtle bg-surface-muted text-ink hover:border-primary/50'
@@ -101,7 +101,7 @@ export default function ProductCard({ product }) {
               <button
                 type="button"
                 onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                className="flex h-7 w-7 items-center justify-center rounded-lg text-ink transition hover:bg-surface"
+                className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg text-ink transition hover:bg-surface"
                 aria-label="تقليل الكمية"
               >
                 <Minus className="h-3.5 w-3.5" />
@@ -112,7 +112,7 @@ export default function ProductCard({ product }) {
               <button
                 type="button"
                 onClick={() => setQuantity((q) => q + 1)}
-                className="flex h-7 w-7 items-center justify-center rounded-lg text-ink transition hover:bg-surface"
+                className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg text-ink transition hover:bg-surface"
                 aria-label="زيادة الكمية"
               >
                 <Plus className="h-3.5 w-3.5" />
@@ -127,7 +127,7 @@ export default function ProductCard({ product }) {
         <button
           type="button"
           onClick={handleAdd}
-          className={`flex w-full items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold transition ${
+          className={`flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold transition ${
             addedFeedback
               ? 'bg-emerald-600 text-white'
               : 'bg-primary text-white shadow-primary hover:bg-primary-hover'
@@ -146,11 +146,11 @@ export default function ProductCard({ product }) {
           )}
         </button>
 
-        {product.print_note && (
+        {/* {product.print_note && (
           <p className="mt-2 text-center text-[11px] text-ink-muted">
             {product.print_note}
           </p>
-        )}
+        )} */}
       </div>
     </article>
   );

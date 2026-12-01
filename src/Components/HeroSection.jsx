@@ -262,12 +262,12 @@ export default function HeroSlider({ onExploreClick }) {
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent lg:bg-gradient-to-l lg:from-black/10 lg:via-transparent lg:to-transparent" />
 
           {/* Image label */}
-          <div className="absolute bottom-5 right-5 flex items-center gap-2 rounded-full border border-white/20 bg-black/35 px-3.5 py-2 text-white backdrop-blur-md">
+          {/* <div className="absolute bottom-5 right-5 flex items-center gap-2 rounded-full border border-white/20 bg-black/35 px-3.5 py-2 text-white backdrop-blur-md">
             <Sparkles className="h-3.5 w-3.5 text-purple-300" />
             <span className="text-xs font-semibold tracking-wide">
               MSM STORE
             </span>
-          </div>
+          </div> */}
         </div>
 
         {/* Content */}
@@ -275,10 +275,10 @@ export default function HeroSlider({ onExploreClick }) {
 
           {/* Text content */}
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-primary-soft px-3.5 py-2 text-xs font-extrabold tracking-wide text-primary">
+            {/* <div className="inline-flex items-center gap-2 rounded-full bg-primary-soft px-3.5 py-2 text-xs font-extrabold tracking-wide text-primary">
               <Sparkles className="h-3.5 w-3.5" />
               <span>{currentSlide.tag}</span>
-            </div>
+            </div> */}
 
             <h1
               key={`heading-${currentSlide.id}`}
@@ -303,7 +303,7 @@ export default function HeroSlider({ onExploreClick }) {
               <button
                 type="button"
                 onClick={onExploreClick}
-                className="group inline-flex items-center gap-3 rounded-xl bg-primary px-6 py-3.5 text-sm font-bold text-white shadow-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-hover active:translate-y-0"
+                className="group cursor-pointer inline-flex items-center gap-3 rounded-xl bg-primary px-6 py-3.5 text-sm font-bold text-white shadow-primary transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary-hover active:translate-y-0"
               >
                 <span>{currentSlide.ctaText}</span>
                 <ArrowDown className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-1" />
@@ -317,7 +317,7 @@ export default function HeroSlider({ onExploreClick }) {
                   type="button"
                   onClick={handlePrev}
                   aria-label="الشريحة السابقة"
-                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-border-subtle bg-surface-muted text-ink transition-all duration-200 hover:border-primary/40 hover:bg-primary-soft hover:text-primary"
+                  className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-border-subtle bg-surface-muted text-ink transition-all duration-200 hover:border-primary/40 hover:bg-primary-soft hover:text-primary"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
@@ -327,7 +327,7 @@ export default function HeroSlider({ onExploreClick }) {
                   type="button"
                   onClick={handleNext}
                   aria-label="الشريحة التالية"
-                  className="flex h-10 w-10 items-center justify-center rounded-xl border border-border-subtle bg-surface-muted text-ink transition-all duration-200 hover:border-primary/40 hover:bg-primary-soft hover:text-primary"
+                  className="flex h-10 cursor-pointer w-10 items-center justify-center rounded-xl border border-border-subtle bg-surface-muted text-ink transition-all duration-200 hover:border-primary/40 hover:bg-primary-soft hover:text-primary"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
@@ -346,7 +346,7 @@ export default function HeroSlider({ onExploreClick }) {
                     onClick={() => setActiveIndex(index)}
                     aria-label={`الانتقال إلى الشريحة ${index + 1}`}
                     aria-current={isActive ? 'true' : undefined}
-                    className={`h-2 rounded-full transition-all duration-300 ${
+                    className={`h-2 cursor-pointer rounded-full transition-all duration-300 ${
                       isActive
                         ? 'w-8 bg-primary'
                         : 'w-2 bg-border-subtle hover:bg-primary/40'
@@ -354,10 +354,10 @@ export default function HeroSlider({ onExploreClick }) {
                   />
                 );
               })}
-
+{/* 
               <span className="mr-2 text-xs font-medium text-ink-muted">
                 {activeIndex + 1} / {totalSlides}
-              </span>
+              </span> */}
             </div>
           </div>
         </div>

@@ -113,6 +113,7 @@ import './App.css';
 import HeroSlider from './Components/HeroSection';
 import AdminLogin from './Components/admin/AdminLogin';
 import AdminDashboard from './Components/admin/AdminDashboard';
+import Footer from './Components/Footer';
 
 const isAdminHash = () =>
   window.location.hash.replace(/^#/, '').toLowerCase() === 'admin';
@@ -235,7 +236,7 @@ export default function App() {
             <HeroSlider />
 
             {loadingProducts ? (
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-2 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {[1, 2, 3].map((n) => (
                   <div
                     key={n}
@@ -268,7 +269,8 @@ export default function App() {
       </main>
 
       <footer className="border-t border-border-subtle bg-surface py-5">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 text-xs text-ink-muted">
+        <Footer />
+        {/* <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 text-xs text-ink-muted">
           <p className="font-semibold">MSM Store</p>
           <button
             type="button"
@@ -277,7 +279,7 @@ export default function App() {
           >
             لوحة الإدارة
           </button>
-        </div>
+        </div> */}
       </footer>
 
       {!isAdminView && (
